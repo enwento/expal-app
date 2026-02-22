@@ -4,7 +4,7 @@ const apiKey = import.meta.env.VITE_GEMINI_API_KEY as string;
 const ai = new GoogleGenAI({ apiKey });
 
 // Using gemini-1.5-flash: fast, cost-effective, and supports vision/multimodal
-const MODEL = "gemini-1.5-pro";
+const MODEL = "gemini-2.0-flash";
 
 const categories = ["Food", "Transport", "Shopping", "Utilities", "Other"];
 
